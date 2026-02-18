@@ -1,16 +1,14 @@
-## Hi there 👋
+# Ashly Ndlovu
 
-<!--
-**ashlydev/ashlydev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Fullstack JavaScript Developer specializing in building MVPs and business tools.
 
-Here are some ideas to get you started:
+## Tech Stack
+- JavaScript
+- React
+- Node.js
+- Express
+- PostgreSQL
+- Prisma
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus
+Building scalable backend systems and clean dashboard interfaces.
